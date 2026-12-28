@@ -1,0 +1,10 @@
+{
+  "fullscreenMode": "BORDERLESS",
+  "pauseOnLostFocusDuringMultiplayer": false,
+  "linux": {
+    "preferredFullscreenMode": "BORDERLESS"
+  },
+  "macos": {
+    "useScaledFramebuffer": false
+  }
+}
